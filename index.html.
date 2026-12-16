@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI COMMANDER</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>✦ AI COMMANDER</h2>
+  <span>PERSONAL AI CENTER</span>
+</header>
+
+<main>
+  <section class="hero">
+    <p>YOUR AI CONTROL CENTER</p>
+    <h1>Một nơi điều phối<br><span>nhiều AI.</span></h1>
+    <p>Trung tâm quản lý và điều hành trí tuệ nhân tạo.</p>
+  </section>
+
+  <section class="panel">
+    <h2>🤖 AI Providers</h2>
+    <label><input type="checkbox" value="ChatGPT" checked> ChatGPT</label>
+    <label><input type="checkbox" value="Gemini"> Gemini</label>
+    <label><input type="checkbox" value="Claude"> Claude</label>
+    <label><input type="checkbox" value="DeepSeek"> DeepSeek</label>
+    <label><input type="checkbox" value="AI tạo ảnh"> AI tạo ảnh</label>
+    <label><input type="checkbox" value="AI tạo video"> AI tạo video</label>
+  </section>
+
+  <section class="panel">
+    <h2>⚙️ Chế độ hoạt động</h2>
+    <select id="mode">
+      <option>Tự thực hiện theo kế hoạch</option>
+      <option>Hỏi tôi khi cần</option>
+    </select>
+  </section>
+
+  <section class="panel">
+    <h2>📝 Nhiệm vụ</h2>
+    <textarea id="task" placeholder="Nhập công việc bạn muốn AI thực hiện..."></textarea>
+    <button onclick="createPlan()">BẮT ĐẦU ĐIỀU HÀNH →</button>
+  </section>
+
+  <section class="panel">
+    <h2>📋 Kết quả</h2>
+    <div id="result">Đang chờ nhiệm vụ...</div>
+  </section>
+</main>
+
+<footer>AI COMMANDER © 2026</footer>
+<script src="app.js"></script>
+</body>
+</html>
